@@ -15,3 +15,38 @@ No momento tenho meu foco em evoluir minhas capacidades como `Desenvolvedor de j
    style="padding-right: 10px;"
    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
           
+   <img
+     align="left"
+     alt="Blender"
+     title="Blender"
+     width="30px"
+     style="padding-right: 10px;"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" />
+
+   <img
+     align="left"
+     alt="Unity"
+     title="Unity"
+     width="30px"
+     style="padding-right: 10px;"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" />
+
+   <img
+     align="left"
+     alt="Unity"
+     title="Unity"
+     width="30px"
+     style="padding-right: 10px;"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
+
+   <img
+     align="left"
+     alt="Unity"
+     title="Unity"
+     width="30px"
+     style="padding-right: 10px;"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-plain.svg" />
+          
+          
+          
+          
