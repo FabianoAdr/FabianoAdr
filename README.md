@@ -33,19 +33,19 @@ No momento tenho meu foco em evoluir minhas capacidades como `Desenvolvedor de j
 
    <img
      align="left"
-     alt="Unity"
-     title="Unity"
+     alt="Canva"
+     title="Canva"
      width="30px"
      style="padding-right: 10px;"
      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
 
    <img
      align="left"
-     alt="Unity"
-     title="Unity"
+     alt="Gimp"
+     title="Gimp"
      width="30px"
      style="padding-right: 10px;"
-     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-plain.svg" />
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" />
           
           
           
